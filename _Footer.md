@@ -1,2 +1,2 @@
 UTPL - Herramientas IA.
-Damián Rosero - David Guamán
+Damián Rosero - Edwin Guamán
