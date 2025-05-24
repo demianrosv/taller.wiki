@@ -1,12 +1,15 @@
-UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA
-MAESTRÍA EN INTELIGENCIA ARTIFICIAL APLICADA
-Herramientas Para Inteligencia Artificial
-GRUPO 7
+# UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA
+***
+
+**# MAESTRÍA EN INTELIGENCIA ARTIFICIAL APLICADA**
+**# Herramientas Para Inteligencia Artificial**
+**# GRUPO 7**
+
 Integrantes:
 Edwin Patricio Guamán Hidalgo
 Damián de Paul Rosero Vinueza
 
-**# **Introducción****
+**# **Introducción******
 
 El presente proyecto se establece como el trabajo final que implementa los conceptos desarrollados en la asignatura de Herramientas para Inteligencia Artificial de la Maestría en Inteligencia Artificial Aplicada de la UTPL.
 El objetivo principal es aplicar herramientas y técnicas de software libre para la recolección, manipulación, análisis y visualización de datos, utilizando una plataforma colaborativa como JupyterLab.
