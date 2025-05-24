@@ -1,4 +1,4 @@
-=  Introducción:
+
 
 El presente proyecto se establece como el trabajo final que implementa los conceptos desarrollados en la asignatura de Herramientas para Inteligencia Artificial de la Maestría en Inteligencia Artificial Aplicada de la UTPL.
 
