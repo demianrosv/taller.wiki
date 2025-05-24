@@ -1,0 +1,36 @@
+En el notebook trabajo_final.ipynb, se generaron varias visualizaciones para explorar los datos de ventas combinados:
+Visualizaciones con Matplotlib/Seaborn:
+Total de Ventas por Región:
+
+
+Tipo: Gráfico de barras.
+Descripción: Muestra la suma total de las ventas (Total_Venta) agrupada por cada Region. Las regiones se ordenan de mayor a menor venta.
+Observación: Permite identificar rápidamente qué regiones geográficas generan mayores ingresos. En la ejecución, la región Centro fue la de mayores ventas.
+Distribución del Total de Venta:
+
+
+Tipo: Histograma con curva de densidad (KDE).
+Descripción: Representa la frecuencia de las transacciones según su Total_Venta.
+Observación: Ayuda a entender el rango de precios de las ventas más comunes y la distribución general de los montos de las transacciones. Se observa una mayor concentración en ventas de menor valor.
+Total de Ventas por Categoría de Producto:
+
+
+Tipo: Gráfico de barras.
+Descripción: Muestra la suma total de las ventas (Total_Venta) agrupada por cada Categoria de producto.
+Observación: Indica qué categorías de productos son las más vendidas en términos de ingresos. Electrónica y Componentes lideran las ventas.
+Visualizaciones con Bokeh:
+Total de Ventas por Región (Interactivo):
+
+
+Tipo: Gráfico de barras vertical interactivo.
+Descripción: Similar al gráfico de Matplotlib, pero con la interactividad de Bokeh.
+Interactividad: Incluye herramientas de hover (muestra la región y el total de ventas al pasar el mouse), zoom (rueda y caja), guardado y reseteo.
+Total de Ventas por Categoría (Interactivo):
+
+
+Tipo: Gráfico de barras vertical interactivo con leyenda y ColumnDataSource.
+Descripción: Muestra las ventas por categoría, utilizando colores distintos para cada una y una leyenda interactiva.
+Interactividad: Incluye herramientas de hover (muestra categoría y ventas), zoom (rueda y caja), guardado y reseteo.
+Visualización Interactiva con Pygwalker:
+Tipo: Interfaz de exploración de datos tipo Tableau.
+Descripción: Se aplicó Pygwalker al DataFrame df_combinado. Esto genera una interfaz gráfica dentro del notebook que permite crear visualizaciones de forma interactiva (arrastrando y soltando campos).
