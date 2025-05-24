@@ -1,0 +1,9 @@
+dev_neil_a. (2024, 20 octubre). Python How-To: Create Sample Data Using Faker. DEV Community. Recuperado de: https://faker.readthedocs.io/en/master/
+
+GeeksforGeeks. (2023, 15 marzo). Python Bokeh tutorial – Interactive Data Visualization with Bokeh. GeeksforGeeks. Recuperado de: https://www.geeksforgeeks.org/python-bokeh-tutorial-interactive-data-visualization-with-bokeh/
+
+GeeksforGeeks. (s. f.). Difference Between Matplotlib VS Seaborn. GeeksforGeeks. Recuperado de: https://www.geeksforgeeks.org/python-bokeh-tutorial-interactive-data-visualization-with-bokeh/
+
+pandas Development Team. (2024). 10 minutes to pandas (Versión 2.2.3). pandas Documentation. Recuperado de: https://pandas.pydata.org/docs/user_guide/10min.html
+
+Python Software Foundation. (2025). sqlite3 — DB-API 2.0 interface for SQLite databases (Python 3.13.3). Python Documentation. Recuperado de: https://docs.python.org/3/library/sqlite3.html
