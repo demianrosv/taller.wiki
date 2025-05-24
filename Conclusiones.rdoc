@@ -1,0 +1,18 @@
+El desarrollo del trabajo final permitió cumplir con los objetivos planteados, demostrando la aplicación práctica de herramientas de software libre en un proyecto de IA y análisis de datos.
+
+Se logró configurar un entorno de trabajo e instalar las librerías necesarias, evidenciando la facilidad de acceso y uso del ecosistema Python.
+
+La generación de datasets sintéticos con Faker resultó ser una herramienta adecuada para obtener datos con una estructura definida y realista, cuando no se cuenta con datos reales o se debe proteger la privacidad.
+
+La integración de Pandas con SQLite3 facilitó la creación y consulta de una base de datos local, demostrando cómo manejar datos tanto desde archivos planos (CSV) como desde bases de datos relacionales.
+
+La manipulación y combinación de DataFrames con Pandas fue crucial para preparar los datos para el análisis, mostrando su potencia para enriquecer la información disponible.
+
+La implementación de visualizaciones con Matplotlib, Seaborn, Bokeh y Pygwalker permitió expolorar las capacidades de visualización en Python:
+Matplotlib y Seaborn para gráficos estáticos claros y efectivos.
+
+Bokeh para añadir interactividad y exploración en el navegador.
+
+Pygwalker como una herramienta potente para la exploración visual rápida sin código.
+
+El uso de JupyterLab como plataforma colaborativa facilitó la integración de código, resultados y explicaciones en un formato reproducible y con posibilidades de compartir.
