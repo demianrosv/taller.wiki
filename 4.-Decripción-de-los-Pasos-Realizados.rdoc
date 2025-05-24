@@ -1,0 +1,45 @@
+El proyecto se desarrolló siguiendo los siguientes pasos para asegurar la correcta generación, almacenamiento, procesamiento y visualización de los datos:
+
+Configuración del Entorno:
+
+Se estableció un entorno de trabajo local.
+Se instalaron todas las librerías necesarias, especificadas en el archivo requirements.txt, utilizando el comando pip install -r requirements.txt.
+
+Generación de Datasets (crear_dataset.py):
+
+Se ejecutó el script crear_dataset.py. Este script utiliza Faker y Pandas para generar dos archivos CSV:
+* data/dataset_ventas_30000.csv: Con 30,000 registros de ventas.
+* data/dataset_clientes_5000.csv: Con 5,000 registros de clientes.
+* Se definió la estructura de los datos, incluyendo productos, precios, categorías y regiones.
+
+Creación de la Base de Datos (crear_bd.py):
+
+Se ejecutó el script crear_bd.py. Este script utiliza Pandas y SQLite3 para:
+Leer el archivo data/dataset_clientes_5000.csv.
+Crear (o reemplazar si ya existe) una base de datos SQLite llamada data/ventas_clientes.db.
+Crear una tabla llamada clientes e insertar todos los datos del CSV en ella.
+
+Verificación de la Base de Datos (sql.py):
+
+Se ejecutó el script sql.py.
+Este script se conecta a la base de datos data/ventas_clientes.db.
+Realiza una consulta para mostrar los 10 primeros registros de la tabla clientes y cuenta el total de registros para verificar la correcta creación y población de la base de datos.
+
+Análisis y Visualización en JupyterLab (trabajo_final.ipynb):
+
+Se abrió y ejecutó el notebook trabajo_final.ipynb en el entorno de JupyterLab.
+
+Carga de Datos: Se importaron las librerías necesarias y se cargaron los datos:
+
+df_ventas desde data/dataset_ventas_30000.csv usando Pandas, convirtiendo la columna de fecha.
+df_clientes desde la tabla clientes de data/ventas_clientes.db usando Pandas y SQLite3.
+
+Combinación de Datos: Se realizó un left merge entre df_ventas y df_clientes usando ID_Cliente como clave, creando el df_combinado.
+
+Exportación: Se guardó el df_combinado en data/dataset_final.csv.
+
+Visualización: 
+Se generaron diversos gráficos utilizando:
+Matplotlib y Seaborn para visualizaciones estáticas.
+Bokeh para visualizaciones interactivas.
+Pygwalker para exploración interactiva del DataFrame.
