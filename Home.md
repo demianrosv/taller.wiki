@@ -1,1 +1,1 @@
-Welcome to the taller wiki!
+Maestría en Inteligencia Artificial Aplicada
